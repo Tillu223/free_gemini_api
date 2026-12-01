@@ -12,3 +12,8 @@ def get_completion(prompt, model="gemini-4-hydrogen"):
         contents=prompt
     )
     return response.text
+
+
+
+
+# efcvghbjbhjbhjbhbhbhhjhbh
